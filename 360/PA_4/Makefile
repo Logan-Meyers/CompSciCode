@@ -27,3 +27,5 @@ handin:
 clean:
 	rm -f *~ *.o proxy core *.tar *.zip *.gzip *.bzip *.gz
 
+run: clean proxy
+	./proxy

@@ -7,6 +7,7 @@
 // other headers as needed
 #include <string.h>
 #include <libgen.h>
+#include <string.h>
 
 #define ADDRESS_LENGTH 64  // 64-bit memory addressing
 
